@@ -39,8 +39,4 @@ _추후 작성 예정입니다_
 
 ## 📐 코딩 컨벤션
 
-- [[CodingConvention/개요]]
-- [[CodingConvention/스크립트 네이밍]]
-- [[CodingConvention/폴더 구조]]
-- [[CodingConvention/코드 스타일]]
-- [[CodingConvention/커밋 메시지 규칙]]
+- [CodingConvention]
