@@ -30,13 +30,11 @@ _추후 작성 예정입니다_
 
 ## 📂 Plugin
 
-- [[Plugin/(목차1)]]
-- [[Plugin/(목차2)]]
-- [[Plugin/(목차3)]]
-- [[Plugin/(목차4)]]
+- [Plugin/페이지 이름1[이름1]]
+- [Plugin/페이지 이름2[이름2]]
 
 ---
 
 ## 📐 코딩 컨벤션
 
-- [CodingConvention/]
+- [CodingConvention/Unreal Engine Coding Convention[Unreal Engine Coding Convention]]
