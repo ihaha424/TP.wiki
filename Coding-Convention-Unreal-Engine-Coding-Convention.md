@@ -23,7 +23,8 @@
 
 - 퍼블릭 → 프로텍티드 → 프라이빗 순서로 선언
 - 독자가 이해하기 쉽게 설계
-`	UCLASS()
+```c++
+	UCLASS()
  
 	class EXAMPLEPROJECT_API AExampleActor : public AActor
 	{
@@ -38,7 +39,8 @@
 			  // 게임 시작 또는 스폰 시 호출
 		virtual void BeginPlay() override;
  
-	};`
+	};
+```
 
 
 ## 📘 코멘트 규칙
