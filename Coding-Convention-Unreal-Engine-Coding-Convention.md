@@ -23,6 +23,22 @@
 
 - 퍼블릭 → 프로텍티드 → 프라이빗 순서로 선언
 - 독자가 이해하기 쉽게 설계
+`	UCLASS()
+ 
+	class EXAMPLEPROJECT_API AExampleActor : public AActor
+	{
+		GENERATED_BODY()
+		
+	public:	
+		// 이 액터 프로퍼티의 디폴트값 설정
+		AExampleActor();
+ 
+	protected:
+		
+			  // 게임 시작 또는 스폰 시 호출
+		virtual void BeginPlay() override;
+ 
+	};`
 
 
 ## 📘 코멘트 규칙
