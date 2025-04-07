@@ -31,6 +31,9 @@ _추후 작성 예정입니다_
 
 ![GitHub drawio guide](https://raw.githubusercontent.com/ihaha424/TP/refs/heads/main/System%20Diagram.drawio.svg)
 
+[세부사항]
+GitHub Main의 Diagram을 확인하시오.
+
 ---
 
 ## 📂 Plugin
